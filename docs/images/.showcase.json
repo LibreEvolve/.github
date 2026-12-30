@@ -1,0 +1,12 @@
+{
+ "outputs": {
+  "card.svg": {
+   "exempt": "exempt:no-card",
+   "fingerprint": "996227e26818a6d72dd8788912dd76a75ad06e42f25ac021d71521b60ea745b0",
+   "repository_id": 1360897368
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
